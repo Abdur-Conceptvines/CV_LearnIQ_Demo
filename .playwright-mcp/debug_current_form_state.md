@@ -1,0 +1,622 @@
+- generic [ref=e1]:
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e8]:
+          - generic [ref=e9]: SpeedX
+          - generic [ref=e10]: LearnIQ
+        - generic [ref=e11]:
+          - generic [ref=e12]:
+            - img
+            - combobox "Test_College" [ref=e13] [cursor=pointer]:
+              - option "ConceptVines_1771830514651 (Org)"
+              - option "CV_Internal (Org)"
+              - option "CV_Test_1 (Org)"
+              - option "Presales - ConceptVines (Org)"
+              - option "Test_College (College)" [selected]
+              - option "Test_College_2026_Unique (College)"
+              - option "Test_College_Created_1... (College)"
+              - option "Test_College_Created_1... (College)"
+              - option "Test_College_Created_1... (College)"
+              - option "Test_College_Created_1... (College)"
+              - option "Test_College_Created_1... (College)"
+              - option "Test_College_Created_1... (College)"
+              - option "Test_College_Created_1... (College)"
+              - option "Test_College_Created_1... (College)"
+              - option "Test_ConceptVines (Org)"
+              - option "Test_CV1186 (Org)"
+              - option "Test_CV2915 (Org)"
+              - option "Test_CV4956 (Org)"
+              - option "Test_CV6143 (Org)"
+              - option "Test_CV7912 (Org)"
+              - option "TestCollege_1771826101703 (College)"
+              - option "TestCollege_1771826140878 (College)"
+              - option "TestCollege_1771826376342 (College)"
+              - option "TestCollege_1771826411578 (College)"
+              - option "TestCollege_1771826491120 (College)"
+              - option "TestCollege_1771826524156 (College)"
+              - option "TestCollege_1771826611949 (College)"
+              - option "TestCollege_1771826669749 (College)"
+              - option "TestCollege_1771826866645 (College)"
+              - option "TestCollege_1771826974386 (College)"
+              - option "TestCollege_1771827890745 (College)"
+              - option "TestCollege_1771827982677 (College)"
+              - option "TestCollege_1771828014369 (College)"
+              - option "TestCollege_1771828109770 (College)"
+              - option "TestCollege_1771828161877 (College)"
+              - option "TestCollege_1771829009246 (College)"
+              - option "TestCollege_1771829142630 (College)"
+              - option "TestCollege_1771829484914 (College)"
+              - option "TestCollege_1771829772504 (College)"
+              - option "TestCollege_1771829856892 (College)"
+              - option "TestCollege_1771831216365 (College)"
+              - option "This_is_an_extremely_l... (College)"
+              - option "This_is_an_extremely_long_... (Org)"
+              - option "UpdatedCollege_1772695281467 (Org)"
+            - generic:
+              - img
+          - button "Toggle theme" [ref=e14] [cursor=pointer]:
+            - img [ref=e15]
+          - button "Profile menu" [ref=e18] [cursor=pointer]:
+            - img [ref=e20]
+            - img [ref=e23]
+    - generic [ref=e25]:
+      - complementary [ref=e26]:
+        - navigation [ref=e27]:
+          - link "Manage Institutions" [ref=e28] [cursor=pointer]:
+            - /url: /admin/organizations
+            - img [ref=e29]
+          - link "Manage Roles" [ref=e32] [cursor=pointer]:
+            - /url: /admin/user-management/roles
+            - img [ref=e33]
+          - link "Manage Syllabus" [ref=e35] [cursor=pointer]:
+            - /url: /admin/user-management/syllabus
+            - img [ref=e36]
+          - link "Manage Users" [ref=e39] [cursor=pointer]:
+            - /url: /admin/user-management
+            - img [ref=e40]
+          - link "Manage Courses" [ref=e45] [cursor=pointer]:
+            - /url: /admin/courses
+            - img [ref=e46]
+          - link "Learning Leaderboard" [ref=e49] [cursor=pointer]:
+            - /url: /admin/leaderboard
+            - img [ref=e50]
+      - main [ref=e53]:
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - heading "Manage Users" [level=2] [ref=e56]
+            - paragraph [ref=e57]: Manage platform users and their roles
+          - generic [ref=e58]:
+            - button "Bulk Upload" [ref=e59] [cursor=pointer]:
+              - img [ref=e60]
+              - generic [ref=e63]: Bulk Upload
+            - button "Create User" [ref=e64] [cursor=pointer]:
+              - img [ref=e65]
+              - generic [ref=e66]: Create User
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - img
+            - textbox "Search..." [ref=e69]
+          - generic [ref=e70]:
+            - generic [ref=e71]:
+              - img [ref=e72]
+              - generic [ref=e74]: "Filters:"
+            - generic [ref=e75]:
+              - combobox [ref=e76] [cursor=pointer]:
+                - option "All Roles" [selected]
+                - option "Manager_1771839751253"
+                - option "Manager_1771839610096"
+                - option "UniqueRole_1771839401510"
+                - option "<script>alert(\"xss\")</script>Special#Role@2024!"
+                - option "UniqueRole_1771839384623"
+                - option "Manager_1771839387021"
+                - option "Coordinator_1771839385383"
+                - option "Analyst_1771839385212"
+                - option "Analyst_1771839371968"
+                - option "Coordinator_1771839371841"
+                - option "Manager_1771839371394"
+                - option "TestCollege_NoDesc_1771838805697"
+                - option "TestCollege_Role_Created_1771838803265"
+                - option "TestCollege_Duplicate_1771838787776"
+                - option "TestCollege_Role_Created_1771838694450"
+                - option "TestCollege_NoDesc_1771838694375"
+                - option "TestCollege_Duplicate_1771838677051"
+                - option "TestCollege_NoDesc_1771838557154"
+                - option "TestCollege_Role_Created_1771838554802"
+                - option "TestCollege_Duplicate_1771838538683"
+                - option "TestCollege_NoDesc_1771838335532"
+                - option "TestCollege_Role_Created_1771838334394"
+                - option "TestCollege_Duplicate_1771838317451"
+                - option "TestCollege_NoDesc_1771838254016"
+                - option "TestCollege_Role_Created_1771838252730"
+                - option "TestCollege_Duplicate_1771838236105"
+                - option "TestCollege_NoDesc_1771838143661"
+                - option "TestCollege_Role_Created_1771838141007"
+                - option "TestCollege_Duplicate_1771838125291"
+                - option "TestCollege_NoDesc_1771837632585"
+                - option "TestCollege_Role_Created_1771837631326"
+                - option "TestCollege_Duplicate_1771837617155"
+                - option "TestCollege_NoDesc_1771837524813"
+                - option "TestCollege_Role_Created_1771837523749"
+                - option "TestCollege_Duplicate_1771837509053"
+                - option "TestCollege_NoDesc_1771837298698"
+                - option "TestCollege_Role_Created_1771837297343"
+                - option "TestCollege_Duplicate_1771837283297"
+                - option "TestCollege_NoDesc_1771837215498"
+                - option "TestCollege_Role_Created_1771837214578"
+                - option "TestCollege_Duplicate_1771837200461"
+                - option "TestCollege_NoDesc_1771837119804"
+                - option "TestCollege_Role_Created_1771837119545"
+                - option "TestCollege_Duplicate_1771837105207"
+                - option "TestCollege_NoDesc_1771837010162"
+                - option "TestCollege_Role_Created_1771837008868"
+                - option "TestCollege_Duplicate_1771836994079"
+                - option "TestCollege_NoDesc_1771836714343"
+                - option "TestCollege_Role_Created_1771836713379"
+                - option "TestCollege_Duplicate_1771836699280"
+                - option "TestCollege_NoDesc_1771836623693"
+                - option "TestCollege_Role_Created_1771836622464"
+                - option "TestCollege_Duplicate_1771836608313"
+                - option "TestCollege_NoDesc_1771836516226"
+                - option "TestCollege_Role_Created_1771836512367"
+                - option "TestCollege_Duplicate_1771836497332"
+                - option "TestCollege_NoDesc_1771836089093"
+                - option "TestCollege_Role_Created_1771836086636"
+                - option "TestCollege_Duplicate_1771836072533"
+                - option "TestCollege_NoDesc_1771835996948"
+                - option "TestCollege_Role_Created_1771835996275"
+                - option "TestCollege_Duplicate_1771835980667"
+                - option "TestCollege_NoDesc_1771835744687"
+                - option "TestCollege_Role_Created_1771835736309"
+                - option "TestCollege_Duplicate_1771835725702"
+                - option "TestCollege_NoDesc_1771835662597"
+                - option "TestCollege_Role_Created_1771835647222"
+                - option "TestCollege_Duplicate_1771835646699"
+                - option "TestCollege_Role_Created_1771835612109"
+                - option "TestCollege_Role_Created_1771835535755"
+                - option "TestCollege_NoDesc_1771835461844"
+                - option "TestCollege_Duplicate_1771835446757"
+                - option "<script>alert(\"xss\")</script>"
+                - option "TestCollege_Role_Created_1771835446282"
+                - option "STUDENT"
+                - option "STAFF"
+                - option "Self"
+              - generic:
+                - img
+            - generic [ref=e77]:
+              - combobox [ref=e78] [cursor=pointer]:
+                - option "All Status" [selected]
+                - option "Active"
+                - option "Inactive"
+              - generic:
+                - img
+        - generic [ref=e79]:
+          - table [ref=e81]:
+            - rowgroup [ref=e82]:
+              - row "User Institution Department Role Batch Status Approval Join Date Actions" [ref=e83]:
+                - columnheader "User" [ref=e84] [cursor=pointer]:
+                  - generic [ref=e85]:
+                    - generic [ref=e86]: User
+                    - generic [ref=e87]:
+                      - img [ref=e88]
+                      - img [ref=e90]
+                - columnheader "Institution" [ref=e92] [cursor=pointer]:
+                  - generic [ref=e93]:
+                    - generic [ref=e94]: Institution
+                    - generic [ref=e95]:
+                      - img [ref=e96]
+                      - img [ref=e98]
+                - columnheader "Department" [ref=e100] [cursor=pointer]:
+                  - generic [ref=e101]:
+                    - generic [ref=e102]: Department
+                    - generic [ref=e103]:
+                      - img [ref=e104]
+                      - img [ref=e106]
+                - columnheader "Role" [ref=e108] [cursor=pointer]:
+                  - generic [ref=e109]:
+                    - generic [ref=e110]: Role
+                    - generic [ref=e111]:
+                      - img [ref=e112]
+                      - img [ref=e114]
+                - columnheader "Batch" [ref=e116] [cursor=pointer]:
+                  - generic [ref=e117]:
+                    - generic [ref=e118]: Batch
+                    - generic [ref=e119]:
+                      - img [ref=e120]
+                      - img [ref=e122]
+                - columnheader "Status" [ref=e124] [cursor=pointer]:
+                  - generic [ref=e125]:
+                    - generic [ref=e126]: Status
+                    - generic [ref=e127]:
+                      - img [ref=e128]
+                      - img [ref=e130]
+                - columnheader "Approval" [ref=e132] [cursor=pointer]:
+                  - generic [ref=e133]:
+                    - generic [ref=e134]: Approval
+                    - generic [ref=e135]:
+                      - img [ref=e136]
+                      - img [ref=e138]
+                - columnheader "Join Date" [ref=e140] [cursor=pointer]:
+                  - generic [ref=e141]:
+                    - generic [ref=e142]: Join Date
+                    - generic [ref=e143]:
+                      - img [ref=e144]
+                      - img [ref=e146]
+                - columnheader "Actions" [ref=e148]:
+                  - generic [ref=e150]: Actions
+            - rowgroup [ref=e151]:
+              - row "Sarah Johnson sarah.johnson.1772695336064@testcollege.edu Test_College Biomedical Research 1772429942010 manager_1771839751253 — Active Approved 05 MAR 2026" [ref=e152]:
+                - cell "Sarah Johnson sarah.johnson.1772695336064@testcollege.edu" [ref=e153]:
+                  - generic [ref=e154]:
+                    - generic "Sarah Johnson" [ref=e155]
+                    - generic "sarah.johnson.1772695336064@testcollege.edu" [ref=e156]
+                - cell "Test_College" [ref=e157]:
+                  - generic "Test_College" [ref=e158]
+                - cell "Biomedical Research 1772429942010" [ref=e159]
+                - cell "manager_1771839751253" [ref=e160]
+                - cell "—" [ref=e161]
+                - cell "Active" [ref=e162]
+                - cell "Approved" [ref=e163]
+                - cell "05 MAR 2026" [ref=e164]
+                - cell [ref=e165]:
+                  - generic [ref=e166]:
+                    - button "Click to deactivate" [ref=e167] [cursor=pointer]
+                    - button "Edit user" [ref=e170] [cursor=pointer]:
+                      - img [ref=e171]
+              - row "Lisa Anderson lisa.anderson.1772694998169@testcollege.edu Test_College Biomedical Research 1772429942010 staff — Active Approved 05 MAR 2026" [ref=e173]:
+                - cell "Lisa Anderson lisa.anderson.1772694998169@testcollege.edu" [ref=e174]:
+                  - generic [ref=e175]:
+                    - generic "Lisa Anderson" [ref=e176]
+                    - generic "lisa.anderson.1772694998169@testcollege.edu" [ref=e177]
+                - cell "Test_College" [ref=e178]:
+                  - generic "Test_College" [ref=e179]
+                - cell "Biomedical Research 1772429942010" [ref=e180]
+                - cell "staff" [ref=e181]
+                - cell "—" [ref=e182]
+                - cell "Active" [ref=e183]
+                - cell "Approved" [ref=e184]
+                - cell "05 MAR 2026" [ref=e185]
+                - cell [ref=e186]:
+                  - generic [ref=e187]:
+                    - button "Click to deactivate" [ref=e188] [cursor=pointer]
+                    - button "Edit user" [ref=e191] [cursor=pointer]:
+                      - img [ref=e192]
+              - row "Emily Davis emily.davis.1772694965985@testcollege.edu Test_College Biomedical Research 1772429942010 staff — Active Approved 05 MAR 2026" [ref=e194]:
+                - cell "Emily Davis emily.davis.1772694965985@testcollege.edu" [ref=e195]:
+                  - generic [ref=e196]:
+                    - generic "Emily Davis" [ref=e197]
+                    - generic "emily.davis.1772694965985@testcollege.edu" [ref=e198]
+                - cell "Test_College" [ref=e199]:
+                  - generic "Test_College" [ref=e200]
+                - cell "Biomedical Research 1772429942010" [ref=e201]
+                - cell "staff" [ref=e202]
+                - cell "—" [ref=e203]
+                - cell "Active" [ref=e204]
+                - cell "Approved" [ref=e205]
+                - cell "05 MAR 2026" [ref=e206]
+                - cell [ref=e207]:
+                  - generic [ref=e208]:
+                    - button "Click to deactivate" [ref=e209] [cursor=pointer]
+                    - button "Edit user" [ref=e212] [cursor=pointer]:
+                      - img [ref=e213]
+              - row "Sarah Johnson sarah.johnson.1772694967686@testcollege.edu Test_College Biomedical Research 1772429942010 manager_1771839751253 — Active Approved 05 MAR 2026" [ref=e215]:
+                - cell "Sarah Johnson sarah.johnson.1772694967686@testcollege.edu" [ref=e216]:
+                  - generic [ref=e217]:
+                    - generic "Sarah Johnson" [ref=e218]
+                    - generic "sarah.johnson.1772694967686@testcollege.edu" [ref=e219]
+                - cell "Test_College" [ref=e220]:
+                  - generic "Test_College" [ref=e221]
+                - cell "Biomedical Research 1772429942010" [ref=e222]
+                - cell "manager_1771839751253" [ref=e223]
+                - cell "—" [ref=e224]
+                - cell "Active" [ref=e225]
+                - cell "Approved" [ref=e226]
+                - cell "05 MAR 2026" [ref=e227]
+                - cell [ref=e228]:
+                  - generic [ref=e229]:
+                    - button "Click to deactivate" [ref=e230] [cursor=pointer]
+                    - button "Edit user" [ref=e233] [cursor=pointer]:
+                      - img [ref=e234]
+              - row "Lisa Anderson lisa.anderson.1772693631450@testcollege.edu Test_College Biomedical Research 1772429942010 manager_1771839751253 — Active Approved 05 MAR 2026" [ref=e236]:
+                - cell "Lisa Anderson lisa.anderson.1772693631450@testcollege.edu" [ref=e237]:
+                  - generic [ref=e238]:
+                    - generic "Lisa Anderson" [ref=e239]
+                    - generic "lisa.anderson.1772693631450@testcollege.edu" [ref=e240]
+                - cell "Test_College" [ref=e241]:
+                  - generic "Test_College" [ref=e242]
+                - cell "Biomedical Research 1772429942010" [ref=e243]
+                - cell "manager_1771839751253" [ref=e244]
+                - cell "—" [ref=e245]
+                - cell "Active" [ref=e246]
+                - cell "Approved" [ref=e247]
+                - cell "05 MAR 2026" [ref=e248]
+                - cell [ref=e249]:
+                  - generic [ref=e250]:
+                    - button "Click to deactivate" [ref=e251] [cursor=pointer]
+                    - button "Edit user" [ref=e254] [cursor=pointer]:
+                      - img [ref=e255]
+          - generic [ref=e258]:
+            - generic [ref=e259]:
+              - generic [ref=e260]:
+                - generic [ref=e261]:
+                  - img [ref=e262]
+                  - generic [ref=e263]: "Rows per page:"
+                - generic [ref=e264]:
+                  - combobox [ref=e265] [cursor=pointer]:
+                    - option "5" [selected]
+                    - option "10"
+                    - option "25"
+                    - option "50"
+                    - option "100"
+                  - generic:
+                    - img
+              - generic [ref=e266]: Showing 1 to 5 of 51 results
+            - generic [ref=e267]:
+              - button "Previous page" [disabled] [ref=e268]:
+                - img [ref=e269]
+              - generic [ref=e271]:
+                - button "1" [ref=e272] [cursor=pointer]
+                - button "2" [ref=e273] [cursor=pointer]
+                - button "3" [ref=e274] [cursor=pointer]
+                - button "4" [ref=e275] [cursor=pointer]
+                - button "5" [ref=e276] [cursor=pointer]
+              - button "Next page" [ref=e277] [cursor=pointer]:
+                - img [ref=e278]
+    - generic [ref=e281]:
+      - generic [ref=e282]:
+        - generic [ref=e283]:
+          - img [ref=e285]
+          - heading "Create User" [level=2] [ref=e286]
+        - button "Close" [ref=e287] [cursor=pointer]:
+          - img [ref=e288]
+      - generic [ref=e291]:
+        - generic [ref=e292]:
+          - img [ref=e293]
+          - generic [ref=e295]: Start year is required for students
+        - generic [ref=e296]:
+          - generic [ref=e297]:
+            - generic [ref=e298]:
+              - img [ref=e299]
+              - generic [ref=e302]: First Name *
+            - textbox "First Name *" [ref=e304]:
+              - /placeholder: Enter first name
+              - text: John
+          - generic [ref=e305]:
+            - generic [ref=e306]:
+              - img [ref=e307]
+              - generic [ref=e310]: Last Name *
+            - textbox "Last Name *" [ref=e312]:
+              - /placeholder: Enter last name
+              - text: Smith
+        - generic [ref=e313]:
+          - generic [ref=e314]:
+            - generic [ref=e315]:
+              - generic [ref=e316]:
+                - img [ref=e317]
+                - generic [ref=e320]: Email *
+              - textbox "Email *" [ref=e321]:
+                - /placeholder: Enter email address
+                - text: john.smith.1772695498271@testcollege.edu
+            - generic [ref=e322]:
+              - generic [ref=e323]:
+                - img [ref=e324]
+                - generic [ref=e326]: Role *
+              - button "STUDENT" [ref=e328] [cursor=pointer]:
+                - generic [ref=e329]: STUDENT
+                - img [ref=e330]
+              - generic [ref=e332]:
+                - img [ref=e333]
+                - paragraph [ref=e335]: "Selected: STUDENT"
+          - generic [ref=e336]:
+            - generic [ref=e337]:
+              - generic [ref=e338]:
+                - img [ref=e339]
+                - generic [ref=e344]: Institution
+              - generic [ref=e345]:
+                - generic [ref=e346]: Test_College
+                - button "Change" [ref=e347] [cursor=pointer]
+            - generic [ref=e348]:
+              - generic [ref=e349]:
+                - img [ref=e350]
+                - generic [ref=e355]: Department *
+              - generic [ref=e356]:
+                - combobox "Department *" [ref=e357]:
+                  - option "Select a department"
+                  - option "Biomedical Research 1772429942010" [selected]
+                  - option "Biomedical Research 1772430037396"
+                  - option "Biomedical Research 1772432227831"
+                  - option "Biomedical Research 1772435838382"
+                  - option "Biomedical Research 1772695293417"
+                  - option "Civil Engineering 1772429941984"
+                  - option "Civil Engineering 1772430034324"
+                  - option "Civil Engineering 1772432232991"
+                  - option "Civil Engineering 1772435847601"
+                  - option "Civil Engineering 1772695300947"
+                  - option "Computer Science 1772429941987"
+                  - option "Computer Science 1772430036630"
+                  - option "Computer Science 1772432219201"
+                  - option "Computer Science 1772435838174"
+                  - option "Computer Science 1772695287830"
+                  - option "Duplicate_1771840380833"
+                  - option "Duplicate_1771840479694"
+                  - option "Duplicate_1771840725835"
+                  - option "Duplicate_1771840839803"
+                  - option "Duplicate_1771844333006"
+                  - option "Duplicate_1771855851967"
+                  - option "Duplicate_1771855986424"
+                  - option "Duplicate_1771856171189"
+                  - option "Duplicate_1771856354718"
+                  - option "Duplicate_1771856464817"
+                  - option "Duplicate_1772425075472"
+                  - option "Duplicate_1772425245544"
+                  - option "Duplicate_1772425369652"
+                  - option "Duplicate_1772425471544"
+                  - option "Duplicate_1772425531105"
+                  - option "Duplicate_1772425644603"
+                  - option "Electrical Engineering 1772429941172"
+                  - option "Electrical Engineering 1772430035701"
+                  - option "Electrical Engineering 1772432228270"
+                  - option "Electrical Engineering 1772435839211"
+                  - option "Electrical Engineering 1772695298315"
+                  - option "Engineering_1771840362542"
+                  - option "Engineering_1771840462357"
+                  - option "Engineering_1771840703815"
+                  - option "Engineering_1771840815997"
+                  - option "Engineering_1771844313409"
+                  - option "Engineering_1771855825776"
+                  - option "Engineering_1771855968347"
+                  - option "Engineering_1771856147870"
+                  - option "Engineering_1771856334925"
+                  - option "Engineering_1771856442224"
+                  - option "Engineering_1772425298964"
+                  - option "Engineering_1772425346671"
+                  - option "Engineering_1772425458961"
+                  - option "Engineering_1772425513954"
+                  - option "Engineering_1772425626268"
+                  - option "Information Technology 1772429956413"
+                  - option "Information Technology 1772430049929"
+                  - option "Information Technology 1772432245709"
+                  - option "Information Technology 1772435861459"
+                  - option "Information Technology 1772695317254"
+                  - option "Mechanical Engineering 1772429942007"
+                  - option "Mechanical Engineering 1772430036027"
+                  - option "Mechanical Engineering 1772432218863"
+                  - option "Mechanical Engineering 1772435833466"
+                  - option "Mechanical Engineering 1772695287285"
+                  - option "Research_1771840363087"
+                  - option "Research_1771840462183"
+                  - option "Research_1771840704755"
+                  - option "Research_1771840816549"
+                  - option "Research_1771844312189"
+                  - option "Research_1771855827833"
+                  - option "Research_1771856149378"
+                  - option "Research_1771856334271"
+                  - option "Research_1771856442517"
+                  - option "Research_1772425052262"
+                  - option "Research_1772425216995"
+                  - option "Research_1772425345597"
+                  - option "Research_1772425456159"
+                  - option "Research_1772425515861"
+                  - option "Research_1772425624043"
+                  - option "Science_1771840362815"
+                  - option "Science_1771840461743"
+                  - option "Science_1771840704564"
+                  - option "Science_1771840814889"
+                  - option "Science_1771844311853"
+                  - option "Science_1771855827237"
+                  - option "Science_1771855968225"
+                  - option "Science_1771856148632"
+                  - option "Science_1771856331933"
+                  - option "Science_1771856440276"
+                  - option "Science_1772425051279"
+                  - option "Science_1772425217046"
+                  - option "Science_1772425346716"
+                  - option "Science_1772425458071"
+                  - option "Science_1772425516174"
+                  - option "Science_1772425626892"
+                  - option "<script>alert(\"xss\")</script>"
+                  - option "Searchable_1771840363129"
+                  - option "Searchable_1771840460885"
+                  - option "Searchable_1771840703951"
+                  - option "Searchable_1771840815613"
+                  - option "Searchable_1771844311174"
+                  - option "Searchable_1771855828137"
+                  - option "Searchable_1771855966663"
+                  - option "Searchable_1771856149418"
+                  - option "Searchable_1771856332822"
+                  - option "Searchable_1771856443837"
+                  - option "Searchable_1772425050336"
+                  - option "Searchable_1772425215936"
+                  - option "Searchable_1772425349616"
+                  - option "Searchable_1772425460221"
+                  - option "Searchable_1772425512452"
+                  - option "Searchable_1772425626667"
+                  - option "Verify_1771840362850"
+                  - option "Verify_1771840460426"
+                  - option "Verify_1771840705536"
+                  - option "Verify_1771840814570"
+                  - option "Verify_1771844313396"
+                  - option "Verify_1771855828422"
+                  - option "Verify_1771855968716"
+                  - option "Verify_1771856150571"
+                  - option "Verify_1771856225397"
+                  - option "Verify_1771856292244"
+                  - option "Verify_1771856333287"
+                  - option "Verify_1771856441314"
+                  - option "Verify_1772425217049"
+                  - option "Verify_1772425347917"
+                  - option "Verify_1772425458831"
+                  - option "Verify_1772425512163"
+                  - option "Verify_1772425623954"
+                - generic:
+                  - img
+            - generic [ref=e358]:
+              - generic [ref=e359]:
+                - img [ref=e360]
+                - generic [ref=e365]: Batch *
+              - generic [ref=e366]:
+                - generic [ref=e367]:
+                  - generic [ref=e368]: Start Year *
+                  - generic [ref=e369]:
+                    - combobox "Start Year *" [ref=e370]:
+                      - option "Select year" [selected]
+                      - option "2016"
+                      - option "2017"
+                      - option "2018"
+                      - option "2019"
+                      - option "2020"
+                      - option "2021"
+                      - option "2022"
+                      - option "2023"
+                      - option "2024"
+                      - option "2025"
+                      - option "2026"
+                      - option "2027"
+                      - option "2028"
+                      - option "2029"
+                      - option "2030"
+                      - option "2031"
+                      - option "2032"
+                      - option "2033"
+                      - option "2034"
+                      - option "2035"
+                      - option "2036"
+                    - generic:
+                      - img
+                  - generic [ref=e371]:
+                    - img [ref=e372]
+                    - generic [ref=e374]: Start year is required
+                - generic [ref=e375]:
+                  - generic [ref=e376]: End Year *
+                  - generic [ref=e377]:
+                    - combobox "End Year *" [ref=e378]:
+                      - option "Select year" [selected]
+                      - option "2016"
+                      - option "2017"
+                      - option "2018"
+                      - option "2019"
+                      - option "2020"
+                      - option "2021"
+                      - option "2022"
+                      - option "2023"
+                      - option "2024"
+                      - option "2025"
+                      - option "2026"
+                      - option "2027"
+                      - option "2028"
+                      - option "2029"
+                      - option "2030"
+                      - option "2031"
+                      - option "2032"
+                      - option "2033"
+                      - option "2034"
+                      - option "2035"
+                      - option "2036"
+                    - generic:
+                      - img
+      - generic [ref=e379]:
+        - button "Cancel" [ref=e380] [cursor=pointer]
+        - button "Create User" [active] [ref=e381] [cursor=pointer]:
+          - img [ref=e382]
+          - generic [ref=e383]: Create User

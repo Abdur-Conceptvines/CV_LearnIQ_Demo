@@ -1,0 +1,30 @@
+{
+  "name": "cv_learniq_demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:role": "npx playwright test tests/manage-role-test-college.spec.ts",
+    "test:college": "npx playwright test tests/add-college-comprehensive-tests.spec.ts",
+    "test:org": "npx playwright test tests/addOrganization.spec.ts",
+    "test:role:report": "npx playwright test tests/manage-role-test-college.spec.ts && node scripts/send-report.js --spec manage-role",
+    "test:college:report": "npx playwright test tests/add-college-comprehensive-tests.spec.ts && node scripts/send-report.js --spec college",
+    "test:org:report": "npx playwright test tests/addOrganization.spec.ts && node scripts/send-report.js --spec organization",
+    "report:serve": "node scripts/send-report.js --serve",
+    "report:send": "node scripts/send-report.js",
+    "report:email-only": "node scripts/send-report.js --email-only"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "nodemailer": "^8.0.1"
+  }
+}
